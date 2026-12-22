@@ -73,7 +73,22 @@
     .walk h3:not(:first-child) { margin-top: 32px; }
     footer { padding: 44px 32px; font-size: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; }
     footer div { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .faq { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; padding: 72px 32px; }
+    .faq h2 { font-size: 44px; }
+    .faq details { border-top: 2px solid var(--navy); }
+    .faq details:last-child { border-bottom: 2px solid var(--navy); }
+    .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 20px 0; cursor: pointer; list-style: none; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; font-size: 32px; line-height: 1; }
+    .faq [open] summary::after { content: "-"; }
+    .faq h3 { font-size: 22px; }
+    .faq details p { max-width: 38em; padding: 0 40px 24px 0; }
     @media (max-width: 760px) {
+      .faq { grid-template-columns: 1fr; gap: 22px; padding: 52px 20px; }
+      .faq h2 { font-size: 34px; }
+      .faq h3 { font-size: 19px; }
+      .faq summary { padding: 17px 0; }
+      .faq details p { padding-right: 20px; }
       body { font-size: 17px; }
       nav { grid-template-columns: 1fr auto; padding: 14px 20px; }
       nav div { display: none; }
@@ -222,6 +237,35 @@
         <h3>Pre šetnje</h3><p>Malom, kratkodlakom ili starijem psu i štenetu obuci jaknu, ako su navikli na nju. Mrak pada rano, pa nosi nešto svetlo, a psu stavi svetleću ogrlicu ako je imaš. Ako šetaš tuđeg psa, za jaknu prvo pitaj vlasnika.</p>
         <h3>Tokom šetnje</h3><p>Gde je posoljeno, pređi na sneg ili travu i ne daj psu da liže šape. Po ledu idi polako i ne daj mu da vuče. Drži se dalje od zaleđenih reka i jezera, jer led može da pukne. Kad se sneg topi, ne hodaj tik uz zgrade zbog ledenica.</p><p>Kad je ispod nule, skrati šetnju. Ako pas drhti, podiže šape ili neće dalje, vratite se odmah.</p>
         <h3>Posle šetnje</h3><p>Operi mu šape mlakom vodom i dobro ih osuši, i između prstiju. Skini grudvice snega i leda.</p>
+      </div>
+    </section>
+    <section class="faq" id="pitanja">
+      <h2>Česta pitanja</h2>
+      <div>
+        <details>
+          <summary><h3>Kako da smirim psa kad pucaju petarde?</h3></summary>
+          <p>Zatvori prozore, spusti roletne i pusti muziku ili TV da se prasak manje čuje. Napravi mu mirno mesto gde može da se sakrije i budi pored njega. Nemoj da vičeš na njega i ne teraj ga da izađe iz skrovišta. Ako se mnogo plaši, javi se veterinaru na vreme, pre Nove godine. Lekove za smirenje daj samo ako ih je veterinar prepisao.</p>
+        </details>
+        <details>
+          <summary><h3>Pas je pojeo čokoladu - šta da radim?</h3></summary>
+          <p>Odmah zovi veterinara, čak i ako pas izgleda dobro. Znaci trovanja nekad počnu tek posle nekoliko sati. Reci koliko pas ima kilograma, koju čokoladu je pojeo, koliko i kada. Crna čokolada je opasnija od mlečne. Nemoj da ga teraš da povraća, osim ako ti veterinar tako kaže.</p>
+        </details>
+        <details>
+          <summary><h3>Pas je pojeo grožđe ili suvo grožđe - da li je opasno?</h3></summary>
+          <p>Da. I grožđe i suvo grožđe mogu da mu oštete bubrege. Nekim psima škodi i mala količina. Zato odmah zovi veterinara i nemoj da čekaš da psu bude loše.</p>
+        </details>
+        <details>
+          <summary><h3>Pas je pojeo pileću kost - šta da radim?</h3></summary>
+          <p>Zovi veterinara i nemoj da teraš psa da povraća, jer kost može da ga povredi. Kuvane i pečene kosti pucaju na oštre komade. Ako se guši, teško diše, stalno povraća, boli ga stomak ili ima krvi u stolici, odmah idi kod veterinara.</p>
+        </details>
+        <details>
+          <summary><h3>Kako da prepoznam trovanje psa?</h3></summary>
+          <p>Česti znaci su povraćanje, proliv, mnogo pljuvačke, slabost, drhtanje i nesiguran hod. Odmah zovi veterinara i ponesi ambalažu ili sliku onoga što je pas pojeo. Nemoj na svoju ruku da mu daješ lekove, mleko ili ulje.</p>
+        </details>
+        <details>
+          <summary><h3>Da li je psu hladno zimi?</h3></summary>
+          <p>Može da bude, najviše malim, kratkodlakim i starijim psima i štencima. Ako drhti, cvili, podiže šape ili neće dalje, vratite se kući. Kad je baš hladno, bolje je nekoliko kratkih šetnji nego jedna duga.</p>
+        </details>
       </div>
     </section>
   </main>
