@@ -235,7 +235,14 @@
     // On phones, open the share menu so the card can be saved to photos or sent.
     // Everywhere else the link simply downloads the image.
     (function () {
-      var link = document.getElementById('kartica'), file = null;
+      var link = document.getElementById('kartica'), file = null, retry = false;
+      // Google Analytics: kartica_klik (tap), then on phones kartica_podeljena
+      // (saved or sent) or kartica_odustao (closed the share menu).
+      function track(name) { if (window.gtag) window.gtag('event', name); }
+      link.addEventListener('click', function () {
+        if (!retry) track('kartica_klik');
+        retry = false;
+      });
       if (!navigator.canShare || !window.matchMedia('(pointer: coarse)').matches) return;
       // Load the image ahead of the tap: sharing must start right after it.
       function load() {
@@ -253,8 +260,9 @@
       link.addEventListener('click', function (e) {
         if (!file) return;
         e.preventDefault();
-        navigator.share({ files: [file] }).catch(function (err) {
-          if (err.name !== 'AbortError') { file = null; link.click(); }
+        navigator.share({ files: [file] }).then(function () { track('kartica_podeljena'); }, function (err) {
+          if (err.name === 'AbortError') track('kartica_odustao');
+          else { file = null; retry = true; link.click(); }
         });
       });
     })();
