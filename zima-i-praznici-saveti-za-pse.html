@@ -59,6 +59,7 @@
     .vet p { font-size: 20px; }
     .walk { display: grid; grid-template-columns: 1fr 1fr; }
     .walk > .side { background: var(--green); padding: 72px 32px 40px; display: flex; flex-direction: column; justify-content: space-between; }
+    .snow { display: none; }
     .side h2 { font-size: 60px; letter-spacing: -1px; }
     .side img { width: 100%; max-width: 540px; height: auto; margin-top: 40px; align-self: center; }
     .walk > .tips { background: var(--mint); padding: 72px clamp(28px, 5vw, 72px); }
@@ -89,8 +90,10 @@
       .tiles p { font-size: 16px; padding-right: 4px; }
       .vet { padding: 52px 22px; margin-top: 56px; }
       .vet h2 { font-size: 32px; }
-      .walk > .side { padding: 48px 20px 20px; }
-      .side h2 { font-size: 40px; }
+      .walk > .side { padding: 0 20px 20px; }
+      .naslov { position: relative; background: var(--navy); color: #fff; margin: 0 -20px; padding: 44px 20px 46px; }
+      .snow { display: block; position: absolute; inset: 0; width: 100%; height: 100%; opacity: .8; }
+      .side h2 { font-size: 40px; max-width: 290px; position: relative; }
       .side img { margin-top: 24px; }
       .walk > .tips { padding: 40px 20px 32px; }
       footer { padding: 36px 20px; }
@@ -208,7 +211,7 @@
     </section>
 
     <section class="walk" id="setnje">
-      <div class="side"><h2>Zimske šetnje - na šta da paziš</h2><img src="zima/setnja.png" width="1200" height="883" alt="Pas u šetnji na povocu" /></div>
+      <div class="side"><div class="naslov"><svg class="snow" aria-hidden="true"><defs><path id="sn" d="M0 0L7.8 1.7M0 0L2.5 7.6M0 0L-5.4 5.9M0 0L-7.8 -1.7M0 0L-2.5 -7.6M0 0L5.4 -5.9" stroke-width="1.9"/><path id="sm" d="M0 0L5.5 0.0M0 0L2.8 4.8M0 0L-2.7 4.8M0 0L-5.5 0.0M0 0L-2.8 -4.8M0 0L2.8 -4.8" stroke-width="1.6"/><filter id="kreda" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".14" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#kreda)" fill="none" stroke="#fff" stroke-linecap="round"><rect width="100%" height="100%" stroke="none"/><use href="#sn" x="91%" y="64"/><use href="#sn" x="60%" y="22"/><use href="#sn" x="30%" y="154"/><use href="#sm" x="12%" y="20"/><use href="#sm" x="82%" y="26"/><use href="#sm" x="96%" y="112"/><use href="#sm" x="70%" y="158"/><circle cx="38%" cy="14" r="1.6" fill="#fff" stroke="none"/><circle cx="97%" cy="22" r="1.8" fill="#fff" stroke="none"/><circle cx="86%" cy="92" r="1.6" fill="#fff" stroke="none"/><circle cx="8%" cy="160" r="1.8" fill="#fff" stroke="none"/><circle cx="50%" cy="150" r="1.5" fill="#fff" stroke="none"/><circle cx="90%" cy="150" r="1.8" fill="#fff" stroke="none"/><circle cx="24%" cy="32" r="1.4" fill="#fff" stroke="none"/></g></svg><h2>Zimske šetnje - na šta da paziš</h2></div><img src="zima/setnja.png" width="1200" height="883" alt="Pas u šetnji na povocu" /></div>
       <div class="tips">
         <h3>Pre šetnje</h3><p>Malom, kratkodlakom ili starijem psu i štenetu obuci jaknu, ako su navikli na nju. Mrak pada rano, pa nosi nešto svetlo, a psu stavi svetleću ogrlicu ako je imaš. Ako šetaš tuđeg psa, za jaknu prvo pitaj vlasnika.</p>
         <h3>Tokom šetnje</h3><p>Gde je posoljeno, pređi na sneg ili travu i ne daj psu da liže šape. Po ledu idi polako i ne daj mu da vuče. Drži se dalje od zaleđenih reka i jezera, jer led može da pukne. Kad se sneg topi, ne hodaj tik uz zgrade zbog ledenica.</p><p>Kad je ispod nule, skrati šetnju. Ako pas drhti, podiže šape ili neće dalje, vratite se odmah.</p>
